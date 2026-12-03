@@ -49,7 +49,7 @@ Trocar *love* e *hate* de posição muda a opinião expressa no fim da frase. Um
 | `project3_sentiment140_entrega_final.py` | Versão em script do notebook final |
 | `Project3_Sentiment140.ipynb` / `.py` | Versão anterior do notebook/script |
 | `Project3_Apresentacao_P3_Luiza_Ehrenberger_Mariana_Albuquerque.pptx` | Slides da apresentação |
-| `Video_apresentacao.mp4` | Gravação da apresentação (também no [YouTube](https://youtu.be/jJre5IPuWco)) |
+| Vídeo da apresentação | Disponível no [YouTube](https://youtu.be/jJre5IPuWco) |
 | `Project3_results.zip` | Resultados arquivados (CSVs e registros) |
 
 ## Como executar
